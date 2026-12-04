@@ -32,18 +32,6 @@ We work with founders and growing businesses in the United States and worldwide.
 
 ---
 
-## Selected Work
-
-| Project | What it does | Domain |
-|---|---|---|
-| [**AI Product Discovery**](https://ineuronltd.com/case-studies/ai-fashion-discovery-platform) | One search for a fashion marketplace that understands plain words, photos, or a photo plus a few words | E-commerce · Search |
-| [**Lease Intelligence**](https://ineuronltd.com/case-studies/lease-intelligence-platform) | Our platform for property teams: reads leases and answers questions with the source attached | PropTech · Document AI |
-| [**Home Service Operations Platform**](https://ineuronltd.com/case-studies/home-service-operations-platform) | Instant quotes, automatic payments, a business phone line and crew tools, built for a US lawn-care company | Home Services · Operations |
-
-**Industries:** Home Services · E-commerce · Property · Drone Inspection
-
----
-
 ## How We Deliver
 
 1. **Discovery:** we test the technical approach on your data before you commit.
